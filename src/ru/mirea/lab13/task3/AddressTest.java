@@ -15,12 +15,13 @@ public class AddressTest {
                 "Казахстан; Акмолинская область. Астана, Кенесары; 40, 1. 9"
         };
 
-        System.out.println("=== Разделитель — запятая (split) ===");
+        System.out.println("Разделитель — запятая (split)");
         for (int i = 0; i < commaAddresses.length; i++) {
+            int n = i + 1;
             System.out.println(Address.parseBySplit(commaAddresses[i]));
         }
 
-        System.out.println("=== Разделители , . ; (StringTokenizer) ===");
+        System.out.println("Разделители , . ; (StringTokenizer)");
         for (int i = 0; i < mixedAddresses.length; i++) {
             System.out.println(Address.parseByTokenizer(mixedAddresses[i]));
         }
