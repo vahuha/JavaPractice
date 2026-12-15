@@ -1,6 +1,6 @@
 package ru.mirea.lab22;
 
-// стек на массиве: элементы добавляются и извлекаются с вершины (LIFO)
+// стек на массиве
 public class ArrayStack {
     private double[] arr;
     private int top;

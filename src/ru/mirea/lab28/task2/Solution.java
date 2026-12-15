@@ -3,7 +3,6 @@ package ru.mirea.lab28.task2;
 import java.util.HashMap;
 import java.util.Map;
 
-// задание 2: программа ничего не выводит на экран и не читает с клавиатуры
 public class Solution {
     // 10 записей (фамилия, имя): ключ - фамилия, значение - имя
     public static HashMap<String, String> createMap() {
