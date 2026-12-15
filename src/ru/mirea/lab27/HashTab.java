@@ -4,7 +4,7 @@ package ru.mirea.lab27;
 public class HashTab {
     public static final int SIZE = 11;
 
-    // хеш-функция: полиномиальный хеш строки, приведенный к диапазону 0..size-1
+    // хеш-функция
     public static int hashtabHash(String key, int size) {
         int h = 0;
         for (int i = 0; i < key.length(); i++) {
