@@ -1,8 +1,5 @@
 package ru.mirea.lab23;
 
-// Тестирование ArrayQueue:
-// добавление элементов, циклическое использование массива,
-// увеличение вместимости, извлечение элементов и очистка очереди
 public class QueueTest {
 
     public static void main(String[] args) {
